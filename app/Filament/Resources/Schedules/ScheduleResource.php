@@ -22,7 +22,7 @@ class ScheduleResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
-    protected static ?string $recordTitleAttribute = 'schedule_id';
+    protected static ?string $recordTitleAttribute = 'Schedule';
 
     public static function form(Schema $schema): Schema
     {

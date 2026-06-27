@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\Courses\Schemas;
 
+use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Schema;
 
 class CourseForm
@@ -10,7 +11,10 @@ class CourseForm
     {
         return $schema
             ->components([
-                //
+                TextInput::make('course_name')
+                    ->required(),
+                TextInput::make('course_code')
+                    ->required(),
             ]);
     }
 }

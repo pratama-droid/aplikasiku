@@ -11,6 +11,8 @@ class CourseInfolist
     {
         return $schema
             ->components([
+                TextEntry::make('course_name'),
+                TextEntry::make('course_code'),
                 TextEntry::make('created_at')
                     ->dateTime()
                     ->placeholder('-'),

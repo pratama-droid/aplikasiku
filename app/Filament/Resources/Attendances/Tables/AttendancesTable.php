@@ -18,7 +18,7 @@ class AttendancesTable
                 TextColumn::make('schedule_id')
                     ->numeric()
                     ->sortable(),
-                TextColumn::make('attendant_at')
+                TextColumn::make('attended_at')
                     ->dateTime()
                     ->sortable(),
                 TextColumn::make('latitude')

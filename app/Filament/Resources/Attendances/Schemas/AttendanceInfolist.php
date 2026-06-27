@@ -13,7 +13,7 @@ class AttendanceInfolist
             ->components([
                 TextEntry::make('schedule_id')
                     ->numeric(),
-                TextEntry::make('attendant_at')
+                TextEntry::make('attended_at')
                     ->dateTime(),
                 TextEntry::make('latitude')
                     ->numeric(),

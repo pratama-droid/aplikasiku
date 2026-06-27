@@ -29,6 +29,11 @@ class LecturersTable
                     ->toggleable(isToggledHiddenByDefault: true),
             ])
             ->filters([
+                //
+            ])
+            ->recordActions([
+                ViewAction::make(),
+                EditAction::make(),
                 \Filament\Actions\Action::make('makeUser')
                     ->label('Jadikan User')
                     ->color('success')
@@ -71,10 +76,6 @@ class LecturersTable
                         $record->update(['user_id' => $user->id]);
                     })
                     ->successNotificationTitle('User berhasil dibuat')
-            ])
-            ->recordActions([
-                ViewAction::make(),
-                EditAction::make(),
             ])
             ->toolbarActions([
                 BulkActionGroup::make([

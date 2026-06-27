@@ -7,6 +7,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Schedule extends Model
 {
+    //
     protected $fillable = [
         'lecturer_id',
         'course_id',
@@ -16,13 +17,12 @@ class Schedule extends Model
         'room',
     ];
 
-    public function course(): BelongsTo
-    {
-        return $this->belongsTo(Course::class);
-    }
-
     public function lecturer(): BelongsTo
     {
         return $this->belongsTo(Lecturer::class);
+    }
+    public function course(): BelongsTo
+    {
+        return $this->belongsTo(Course::class);
     }
 }

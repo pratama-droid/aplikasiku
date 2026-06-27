@@ -15,6 +15,10 @@ class CoursesTable
     {
         return $table
             ->columns([
+                TextColumn::make('course_name')
+                    ->searchable(),
+                TextColumn::make('course_code')
+                    ->searchable(),
                 TextColumn::make('created_at')
                     ->dateTime()
                     ->sortable()
